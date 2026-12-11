@@ -3018,6 +3018,26 @@ if (withdrawButton) {
     /* DATOS DE CUENTAS */
     // Estadísticas independientes por cuenta: los valores vacíos se muestran como "***".
     const accountData = {
+      "4461163131": {
+        password: "max123456",
+        total: "", // Sin configurar: se muestra "***" en ambas monedas.
+        cash: "",
+        holdingsValue: "",
+        profitPosition: "",
+        profitTotal: "2765458.25 MX",
+        positions: [],
+        payments: [],
+        ipoPayments: [],
+        // Los datos de IPO sin configurar de esta cuenta se muestran como "***".
+        ipoHoldings: {
+          stockName: "***",
+          stockCode: "***",
+          purchaseQuantity: "***",
+          purchasePrice: "***",
+          allocatedQuantity: "***"
+        }
+      },
+
       "8991595405": {
         password: "mx123456",
         total: "", // Sin configurar: se muestra "***" en ambas monedas.
@@ -3060,7 +3080,7 @@ if (withdrawButton) {
 
       "8992131322": {
         password: "mx123456",
-        total: "", // Sin configurar: se muestra "***" en ambas monedas.
+        total: "-9282.05 USD",
         cash: "",
         holdingsValue: "",
         profitPosition: "",
@@ -3070,11 +3090,11 @@ if (withdrawButton) {
         ipoPayments: [],
         // Los datos de IPO sin configurar se muestran como "****".
         ipoHoldings: {
-          stockName: "",
+          stockName: "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
           stockCode: "",
-          purchaseQuantity: "",
-          purchasePrice: "",
-          allocatedQuantity: ""
+          purchaseQuantity: "1000",
+          purchasePrice: "400.43 USDT",
+          allocatedQuantity: "28"
         }
       },
 
@@ -3092,7 +3112,7 @@ if (withdrawButton) {
         ipoHoldings: {
           stockName: "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
           stockCode: "",
-          purchaseQuantity: "",
+          purchaseQuantity: "2000",
           purchasePrice: "400.43 USDT",
           allocatedQuantity: "18"
         }
